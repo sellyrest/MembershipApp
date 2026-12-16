@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F6FA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="25dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add Membership"
+            android:textSize="27sp"
+            android:textStyle="bold"
+            android:textColor="#243B64"
+            android:layout_marginBottom="25dp"/>
+
+        <EditText
+            android:id="@+id/etMembershipName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Membership Name (Gold, Silver)"/>
+
+        <EditText
+            android:id="@+id/etDiscount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Discount Percentage"
+            android:inputType="number"/>
+
+        <EditText
+            android:id="@+id/etBenefit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Membership Benefit"/>
+
+        <Button
+            android:id="@+id/btnSaveMembership"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="SAVE MEMBERSHIP"
+            android:layout_marginTop="25dp"/>
+
+        <Button
+            android:id="@+id/btnBackAdmin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="BACK"/>
+
+    </LinearLayout>
+</ScrollView>
